@@ -42,17 +42,15 @@ Effects and camera frames are processed on the device for responsive previews.
 Internet access may still be required for licensing and cloud-delivered effect
 packages.
 
-## Android beta 3.0.8-beta.1
+## Android beta 3.0.8-beta.2
 
-This prerelease expands face shaping with Face Length and Head Size and
-improves live preview performance on Android.
+This beta improves Android preview and streaming performance and adds render-scale, parallel face-tracking and makeup warm-up controls. See the [changelog](CHANGELOG.md#308-beta2) for all changes.
 
-Download [the beta AAR and checksum](https://github.com/nosmai/nosmai_effects_sdk_android/releases/tag/v3.0.8-beta.1)
-and verify the archive with `shasum -a 256 -c SHA256SUMS`.
+Download [the Android beta AAR and checksum](https://github.com/nosmai/nosmai_effects_sdk_android/releases/tag/v3.0.8-beta.2). The AAR supports Android API 24 and later on `arm64-v8a` and `armeabi-v7a`. Verify the download with `shasum -a 256 -c SHA256SUMS`.
 
 | Artifact | Size | SHA-256 |
 | --- | ---: | --- |
-| `nosmai-sdk-3.0.8-beta.1.aar` | 37,956,645 bytes | `3e0d77ec06fa93a5ff1c7e38810c00d4401d9b2fd5453db783ad3f3733dcdf24` |
+| `nosmai-sdk-3.0.8-beta.2.aar` | 38,013,591 bytes | `5e1f8f98ebf53afd988054feafe951e0b7cde9d54931e9324ed4df033d1d2e50` |
 
 ## Requirements
 
@@ -66,7 +64,7 @@ and verify the archive with `shasum -a 256 -c SHA256SUMS`.
 
 A valid Nosmai commercial license and license key are required.
 
-## Download
+## Stable download
 
 Download `nosmai-sdk-3.0.7.aar` and `SHA256SUMS` from the
 [latest GitHub release](https://github.com/nosmai/nosmai_effects_sdk_android/releases/latest).
