@@ -12,6 +12,8 @@ streaming integrations.
 It is designed for native Android camera, social media, video, live streaming,
 video chat, virtual makeup, and branded AR applications.
 
+Download the release AAR and verify its checksum before adding it to your Gradle app. [Installation guide](https://nosmai.com/docs/effects/installation/android/) · [Camera quickstart](https://nosmai.com/docs/effects/quickstart/android/) · [API reference](https://nosmai.com/docs/effects/reference/api/android/)
+
 ## Main features
 
 | Capability | Android SDK features |
@@ -76,12 +78,6 @@ shasum -a 256 -c SHA256SUMS
 - General reliability improvements.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
-
-## Documentation
-
-See the [complete Android integration guide](https://nosmai.com/docs/effects/installation/android/)
-for installation, permissions, camera lifecycle, effects, recording, streaming,
-and troubleshooting.
 
 ## Support
 
