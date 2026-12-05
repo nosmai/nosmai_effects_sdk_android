@@ -44,6 +44,16 @@ Effects and camera frames are processed on the device for responsive previews.
 Internet access may still be required for licensing and cloud-delivered effect
 packages.
 
+## Android beta 3.0.8-beta.3
+
+Fixed overly bright streams and recordings.
+
+Download the [Android beta AAR](https://github.com/nosmai/nosmai_effects_sdk_android/releases/download/v3.0.8-beta.3/nosmai-sdk-3.0.8-beta.3.aar) and [SHA256SUMS](https://github.com/nosmai/nosmai_effects_sdk_android/releases/download/v3.0.8-beta.3/SHA256SUMS). The beta supports Android API 24 and later on `arm64-v8a` and `armeabi-v7a`. Run `shasum -a 256 -c SHA256SUMS` to verify the download.
+
+| Artifact | Size | SHA-256 |
+| --- | ---: | --- |
+| `nosmai-sdk-3.0.8-beta.3.aar` | 38,012,983 bytes | `88c47bc9341f7eb61a9d65c44fb1384b4626cdb514413400e57dd8863091eeed` |
+
 ## Requirements
 
 | Item | Requirement |
