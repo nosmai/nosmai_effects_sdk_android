@@ -24,7 +24,6 @@ in this file.
 - Added `NosmaiSDK.setRenderScale(float)`, `NosmaiSDK.setParallelFaceTracking(boolean)`, and a completion callback for `NosmaiBeauty.warmUpMakeup(...)`. Parallel tracking is opt-in for YUV input and adds one frame of latency.
 - Fixed a startup crash in SDK networking and updated the connections used for license verification and Cloud Filters.
 - Remove any workaround that darkens the input to compensate for overly bright streams or recordings.
-- Removed the `getDebugFilters(...)` methods and their discovery callback. Apps that called them must update those calls before upgrading. Use `NosmaiEffects.getLocalFilters()` to list bundled filters.
 
 Requires Android 7.0 (API 24) or later. The AAR includes `arm64-v8a` and `armeabi-v7a`.
 
