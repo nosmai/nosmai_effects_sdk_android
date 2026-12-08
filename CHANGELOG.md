@@ -14,16 +14,15 @@ in this file.
 ### Beauty and AR effects
 
 - Reduced pauses when applying makeup or beauty presets for the first time. Removing a filter now stops its processing and reduces CPU use.
-- Added Face Length and Head Size controls and improved face reshaping in `.nosmai` packages.
-- Improved the match between packaged makeup and effects on Android and their appearance in Nosmai Studio.
+- Added Face Length and Head Size controls and improved face reshaping in external filters.
+- External filters, including makeup, now render more consistently across Android and Nosmai Studio.
 - An active avatar can now use a solid color, an image, a video, or live frames as its background.
-- On lower-end devices, applying a new `.nosmai` package replaces the active package. Compatible built-in beauty controls and makeup layers in a single beauty package can still be used together.
+- On lower-end devices, applying a new external filter replaces the active external filter. Compatible built-in beauty controls can still be used alongside the makeup layers in a single external beauty filter.
 
 ### Integration notes
 
 - Added `NosmaiSDK.setRenderScale(float)`, `NosmaiSDK.setParallelFaceTracking(boolean)`, and a completion callback for `NosmaiBeauty.warmUpMakeup(...)`. Parallel tracking is opt-in for YUV input and adds one frame of latency.
 - Fixed a startup crash in SDK networking and updated the connections used for license verification and Cloud Filters.
-- Remove any workaround that darkens the input to compensate for overly bright streams or recordings.
 
 Requires Android 7.0 (API 24) or later. The AAR includes `arm64-v8a` and `armeabi-v7a`.
 

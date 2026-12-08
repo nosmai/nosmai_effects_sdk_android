@@ -22,10 +22,10 @@ Download the release AAR and verify its checksum before adding it to your Gradle
 | Beauty filters | Skin smoothing, skin whitening, sharpening, teeth whitening, and adjustable intensity |
 | Virtual makeup | Lipstick, blusher, eyeshadow, eyelashes, eyebrows, and eye color |
 | Face reshape | Face slimming plus adjustable eyes, nose, chin, jaw, lips, forehead, and brows |
-| AR face effects | Face-tracked 2D and 3D masks, stickers, particles, animations, and protected `.nosmai` packages |
-| Background effects | Background segmentation, blur, solid color, image, video, and authored background packages |
+| AR face effects | Face-tracked 2D and 3D masks, stickers, particles, animations, and protected external filters |
+| Background effects | Background segmentation, blur, solid color, image, video, and external background filters |
 | Interactive games | Camera-based `.nosmai` games with tap input, lifecycle controls, and game-event callbacks |
-| Local and cloud effects | Bundled packages plus catalog browsing, downloading, caching, applying, and removal |
+| Local and cloud effects | Bundled external filters and a cloud catalog for browsing, downloading, caching, applying, and removing filters |
 | Recording and streaming | Filtered video recording plus processed texture and frame output for live-streaming integrations |
 | Camera controls | Front and back camera switching, preview lifecycle, active-effect state, and typed removal controls |
 
@@ -41,8 +41,7 @@ Download the release AAR and verify its checksum before adding it to your Gradle
 ## On-device processing
 
 Effects and camera frames are processed on the device for responsive previews.
-Internet access may still be required for licensing and cloud-delivered effect
-packages.
+Internet access may still be required for licensing and cloud-delivered external filters.
 
 ## Requirements
 
@@ -73,7 +72,7 @@ shasum -a 256 -c SHA256SUMS
 
 ## Upgrading from 3.0.7
 
-- The SDK preserves neutral brightness in streams and recordings. Remove any input-darkening workaround used with earlier versions.
+- The SDK preserves neutral brightness in streams and recordings.
 - Apps that use `getDebugFilters(...)` must update those calls. Use `NosmaiEffects.getLocalFilters()` to list bundled filters.
 - YUV streaming supports optional parallel face tracking. It adds one frame of latency and is off by default.
 
