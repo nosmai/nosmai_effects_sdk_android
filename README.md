@@ -1,7 +1,7 @@
 # Nosmai Effects SDK for Android
 
 [![Android API 24+](https://img.shields.io/badge/Android-API%2024%2B-green)](https://developer.android.com/about/versions/nougat)
-[![Version 3.0.7](https://img.shields.io/badge/version-3.0.7-blue)](../../releases/tag/v3.0.7)
+[![Version 3.0.8](https://img.shields.io/badge/version-3.0.8-blue)](../../releases/tag/v3.0.8)
 [![ABI arm64-v8a and armeabi-v7a](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a-lightgrey)](https://developer.android.com/ndk/guides/abis)
 
 Nosmai Effects SDK for Android is a real-time Android camera effects SDK for AR
@@ -48,7 +48,7 @@ packages.
 
 | Item | Requirement |
 | --- | --- |
-| SDK version | `3.0.7` |
+| SDK version | `3.0.8` |
 | Minimum Android version | Android 7.0, API 24 |
 | Supported ABIs | `arm64-v8a`, `armeabi-v7a` |
 | Java compatibility | Java 11 |
@@ -58,12 +58,12 @@ A valid Nosmai commercial license and license key are required.
 
 ## Download
 
-Download `nosmai-sdk-3.0.7.aar` and `SHA256SUMS` from the
-[latest GitHub release](https://github.com/nosmai/nosmai_effects_sdk_android/releases/latest).
+Download `nosmai-sdk-3.0.8.aar` and `SHA256SUMS` from the
+[3.0.8 release](https://github.com/nosmai/nosmai_effects_sdk_android/releases/tag/v3.0.8).
 
 | Artifact | Size | SHA-256 |
 | --- | ---: | --- |
-| `nosmai-sdk-3.0.7.aar` | 40,433,979 bytes (38.6 MiB) | `8e72c0b7a95fd477c3256d67f1c6721fecd3d3cde43d1ca9078eee895425faa8` |
+| `nosmai-sdk-3.0.8.aar` | 40,813,000 bytes (38.9 MiB) | `45c4a25bcf96c82763c6b88f5c42e679ffb814edd5096ad7c4907919cd4bdadf` |
 
 Verify the downloaded artifact before integration:
 
@@ -71,13 +71,13 @@ Verify the downloaded artifact before integration:
 shasum -a 256 -c SHA256SUMS
 ```
 
-## What's new in 3.0.7
+## Upgrading from 3.0.7
 
-- Improved face-tracking consistency for beauty, makeup, and combined effects.
-- Improved overall performance and runtime stability.
-- General reliability improvements.
+- The SDK preserves neutral brightness in streams and recordings. Remove any input-darkening workaround used with earlier versions.
+- Apps that use `getDebugFilters(...)` must update those calls. Use `NosmaiEffects.getLocalFilters()` to list bundled filters.
+- YUV streaming supports optional parallel face tracking. It adds one frame of latency and is off by default.
 
-See [CHANGELOG.md](CHANGELOG.md) for release history.
+See the [changelog](CHANGELOG.md) for all changes in 3.0.8.
 
 ## Support
 
