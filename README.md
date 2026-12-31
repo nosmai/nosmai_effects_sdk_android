@@ -1,7 +1,7 @@
 # Nosmai Effects SDK for Android
 
 [![Android API 24+](https://img.shields.io/badge/Android-API%2024%2B-green)](https://developer.android.com/about/versions/nougat)
-[![Version 3.0.8](https://img.shields.io/badge/version-3.0.8-blue)](../../releases/tag/v3.0.8)
+[![Version 3.0.9-beta.1](https://img.shields.io/badge/version-3.0.9--beta.1-blue)](../../releases/tag/v3.0.9-beta.1)
 [![ABI arm64-v8a and armeabi-v7a](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a-lightgrey)](https://developer.android.com/ndk/guides/abis)
 
 Nosmai Effects SDK for Android is a real-time Android camera effects SDK for AR
@@ -47,7 +47,7 @@ Internet access may still be required for licensing and cloud-delivered external
 
 | Item | Requirement |
 | --- | --- |
-| SDK version | `3.0.8` |
+| SDK version | `3.0.9-beta.1` |
 | Minimum Android version | Android 7.0, API 24 |
 | Supported ABIs | `arm64-v8a`, `armeabi-v7a` |
 | Java compatibility | Java 11 |
@@ -57,12 +57,12 @@ A valid Nosmai commercial license and license key are required.
 
 ## Download
 
-Download `nosmai-sdk-3.0.8.aar` and `SHA256SUMS` from the
-[3.0.8 release](https://github.com/nosmai/nosmai_effects_sdk_android/releases/tag/v3.0.8).
+Download `nosmai-sdk-3.0.9-beta.1.aar` and `SHA256SUMS` from the
+[3.0.9-beta.1 release](https://github.com/nosmai/nosmai_effects_sdk_android/releases/tag/v3.0.9-beta.1).
 
 | Artifact | Size | SHA-256 |
 | --- | ---: | --- |
-| `nosmai-sdk-3.0.8.aar` | 40,813,000 bytes (38.9 MiB) | `45c4a25bcf96c82763c6b88f5c42e679ffb814edd5096ad7c4907919cd4bdadf` |
+| `nosmai-sdk-3.0.9-beta.1.aar` | 47,308,435 bytes (45.1 MiB) | `a1254c9ba68a0a17b8eda21deb20930fdf41800b9b4ee3a1d38a34d287c30f68` |
 
 Verify the downloaded artifact before integration:
 
@@ -70,13 +70,11 @@ Verify the downloaded artifact before integration:
 shasum -a 256 -c SHA256SUMS
 ```
 
-## Upgrading from 3.0.7
+## Beta integration
 
-- The SDK preserves neutral brightness in streams and recordings.
-- Apps that use `getDebugFilters(...)` must update those calls. Use `NosmaiEffects.getLocalFilters()` to list bundled filters.
-- YUV streaming supports optional parallel face tracking. It adds one frame of latency and is off by default.
+For changes in this beta, see the [changelog](CHANGELOG.md).
 
-See the [changelog](CHANGELOG.md) for all changes in 3.0.8.
+Download the AAR and verify it with `SHA256SUMS`. The SDK supports Android 7.0 (API 24) and later on `arm64-v8a` and `armeabi-v7a`. Java-only apps that consume the AAR directly need the Kotlin standard library on their runtime classpath. The beta was verified with `implementation("org.jetbrains.kotlin:kotlin-stdlib:2.0.21")`.
 
 ## Support
 
